@@ -4,6 +4,7 @@ export default function Nav() {
   return (
     <div>
         <h1>navbar</h1>
+        <p>main</p>
     </div>
   )
 }
