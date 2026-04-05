@@ -15,8 +15,8 @@ const Forms = () => {
       <input {...register("email")} placeholder="Enter email" />
       <select {...register("category")}>
         <option value="">select</option>
-        <option value="cat-a">category a</option>
-        <option value="cat-b">category b</option>
+        <option value="cat-a">category 1</option>
+        <option value="cat-b">category 2</option>
       </select>
       <button type="submit">Submit</button>
     </form>
